@@ -1,0 +1,6 @@
+{
+  "name": "DU Master Book",
+  "description": "Dhaka University 30-Year Admission Master Preparation Digital Book covering Physics, Chemistry, Higher Math, and Biology with complete compiled theory, 2,184 interactive MCQs, 122 written solutions, and original diagrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

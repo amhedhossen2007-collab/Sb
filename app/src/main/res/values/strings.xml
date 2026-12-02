@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">DU Master Book</string>
+    <string name="app_subtitle_bn">ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষা — বিগত ৩০ বছরের মাস্টার প্রশ্নব্যাংক ও থিওরি</string>
+    <string name="home_title">ঢা.বি. মাস্টার বুক</string>
+    <string name="home_subtitle">বিগত ৩০ বছরের (২০০৩–২৬) সম্পূর্ণ PCMB থিওরি, MCQ ও লিখিত সমাধান</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_bookmarks">বুকমার্ক</string>
+    <string name="nav_search">খুঁজুন</string>
+    <string name="tab_theory">থিওরি</string>
+    <string name="tab_mcq">MCQ</string>
+    <string name="tab_written">লিখিত</string>
+    <string name="next_to_mcq">পরবর্তী ধাপ: MCQ অনুশীলন</string>
+    <string name="next_to_written">পরবর্তী ধাপ: লিখিত প্রশ্ন</string>
+    <string name="next_chapter">পরবর্তী অধ্যায়</string>
+    <string name="prev_chapter">পূর্ববর্তী অধ্যায়</string>
+    <string name="study_mode">পড়ার মোড</string>
+    <string name="practice_mode">অনুশীলন মোড</string>
+    <string name="show_solution">উত্তর ও ব্যাখ্যা দেখুন</string>
+    <string name="hide_solution">উত্তর ও ব্যাখ্যা লুকান</string>
+    <string name="show_written_solution">সমাধান দেখুন</string>
+    <string name="hide_written_solution">সমাধান লুকান</string>
+    <string name="type_toc">টাইপ সূচিপত্র</string>
+    <string name="no_written_title">এই অধ্যায়ে কোনো লিখিত প্রশ্ন নেই</string>
+    <string name="no_written_desc">বিগত ঢাকা বিশ্ববিদ্যালয় ভর্তি পরীক্ষার মূল PDF প্রশ্নব্যাংকে এই অধ্যায়ে কোনো লিখিত প্রশ্ন অন্তর্ভুক্ত ছিল না।</string>
+    <string name="search_placeholder">অধ্যায়, টাইপ বা বিষয় খুঁজুন...</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_bookmark">বুকমার্ক করুন</string>
+    <string name="cd_toc">টাইপ সূচিপত্র খুলুন</string>
+    <string name="cd_clear_search">অনুসন্ধান মুছুন</string>
+    <string name="cd_pdf_box">মূল প্রশ্নব্যাংকের নির্ভুল বিষয়বস্তু</string>
+    <string name="cd_diagram">অধ্যায়ের ভেক্টর চিত্র</string>
+</resources>

@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hard-offset subtle cartoon shadow for book -->
+    <path
+        android:fillColor="#0D1426"
+        android:pathData="M29,40 Q42,36 56,42 Q70,36 83,40 L83,74 Q70,70 56,76 Q42,70 29,74 Z" />
+    <!-- Open Master Book Left Page -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#0F172A"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M26,38 Q40,34 54,40 L54,73 Q40,67 26,71 Z" />
+    <!-- Open Master Book Right Page -->
+    <path
+        android:fillColor="#E8EEF8"
+        android:strokeColor="#0F172A"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M54,40 Q68,34 82,38 L82,71 Q68,67 54,73 Z" />
+    <!-- Book Spine Accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#334E8F"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M54,40 L54,73" />
+    <!-- Editorial Page Lines Left -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#475569"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M33,47 Q41,45 48,48 M33,54 Q41,52 48,55 M33,61 Q41,59 46,61" />
+    <!-- Editorial Page Lines Right -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#475569"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M60,48 Q67,45 75,47 M60,55 Q67,52 75,54 M62,61 Q68,59 75,61" />
+    <!-- Scholarly 4-Point Crest Star above Book -->
+    <path
+        android:fillColor="#93C5FD"
+        android:strokeColor="#0F172A"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M54,23 L57,30 L64,33 L57,36 L54,43 L51,36 L44,33 L51,30 Z" />
+    <!-- Bookmark Ribbon -->
+    <path
+        android:fillColor="#3B82F6"
+        android:strokeColor="#0F172A"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:pathData="M68,37 L74,37 L74,50 L71,47 L68,50 Z" />
+</vector>
